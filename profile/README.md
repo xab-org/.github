@@ -1,4 +1,4 @@
-<a href="https://xab.tn/en/"><img src="xab-solutions.png" alt="XAB Solutions: websites, apps, AI agents and VPS servers" width="100%"></a>
+<a href="https://xab.tn/en/"><img src="https://raw.githubusercontent.com/xab-org/.github/main/profile/xab-solutions.png" alt="XAB Solutions: websites, apps, AI agents and VPS servers" width="100%"></a>
 
 # XAB Solutions
 
