@@ -4,13 +4,13 @@
 
 **Web, AI and cloud agency in Tunis.** One team for everything digital in a company, from a small fix to its whole network.
 
-[Website](https://xab.tn/en/) · [Lisa OS](https://lisa.xab.tn/en/) · [WhatsApp](https://wa.me/21654166821) · [contact@xab.tn](mailto:contact@xab.tn)
+[Website](https://xab.tn/en/) · [Lisa Guard](https://lisa.xab.tn/en/) · [WhatsApp](https://wa.me/21654166821) · [contact@xab.tn](mailto:contact@xab.tn)
 
-## Lisa OS
+## Lisa Guard
 
 A box you plug into your company network. Lisa checks the security every day, watches your computers and servers, explains what is wrong and repairs once a manager says yes. She works alongside your antivirus and your backups, and does not replace them.
 
-[See Lisa OS](https://lisa.xab.tn/en/). The price is on request, after a demonstration.
+[See Lisa Guard](https://lisa.xab.tn/en/). The price is on request, after a demonstration.
 
 ## What we run
 
@@ -38,7 +38,7 @@ A box you plug into your company network. Lisa checks the security every day, wa
 
 **Agence web, IA et cloud à Tunis.** Une seule équipe pour tout le digital d'une entreprise, de la petite correction au réseau complet.
 
-**[Lisa OS](https://lisa.xab.tn/)** est un boîtier à brancher au réseau de votre entreprise. Lisa contrôle la sécurité chaque jour, surveille vos ordinateurs et vos serveurs, explique ce qui ne va pas et répare après l'accord d'un responsable. Elle complète votre antivirus et vos sauvegardes, sans les remplacer. Prix sur devis, après une démonstration.
+**[Lisa Guard](https://lisa.xab.tn/)** est un boîtier à brancher au réseau de votre entreprise. Lisa contrôle la sécurité chaque jour, surveille vos ordinateurs et vos serveurs, explique ce qui ne va pas et répare après l'accord d'un responsable. Elle complète votre antivirus et vos sauvegardes, sans les remplacer. Prix sur devis, après une démonstration.
 
 | Produit | Ce qu'il fait |
 | --- | --- |
@@ -62,7 +62,7 @@ Vous avez déjà un site ? [Faites son bilan gratuit](https://xab.tn/bilan-site/
 
 **وكالة ويب وذكاء اصطناعي وحوسبة سحابية في تونس.** فريق واحد لكل ما هو رقمي في شركتك، من إصلاح صغير إلى الشبكة بأكملها.
 
-**[Lisa OS](https://lisa.xab.tn/ar/)** جهاز صغير يوصل بشبكة شركتك. ليزا تفحص الأمان كل يوم، وتراقب الحواسيب والخوادم، وتشرح المشكلة، وتصلح بعد موافقة المسؤول. وهي تكمّل برنامج مكافحة الفيروسات والنسخ الاحتياطي ولا تعوّضهما. السعر حسب الطلب، بعد عرض توضيحي.
+**[Lisa Guard](https://lisa.xab.tn/ar/)** جهاز صغير يوصل بشبكة شركتك. ليزا تفحص الأمان كل يوم، وتراقب الحواسيب والخوادم، وتشرح المشكلة، وتصلح بعد موافقة المسؤول. وهي تكمّل برنامج مكافحة الفيروسات والنسخ الاحتياطي ولا تعوّضهما. السعر حسب الطلب، بعد عرض توضيحي.
 
 - [**خوادم مُدارة**](https://xab.tn/ar/serveurs/): خادم VPS نركّبه ونؤمّنه ونراقبه لك، مع [فضاء حريف](https://cloud.xab.tn)
 - [**مساعد واتساب**](https://xab.tn/ar/assistant-whatsapp/): يرد على حرفائك ليلا ونهارا على رقمك، بالدارجة والفرنسية والعربية والإنجليزية
